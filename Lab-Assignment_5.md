@@ -1,8 +1,8 @@
 # Google Maps, Weather and YouTube Api
-![](https://github.com/nagarajureddymyaka/Programming-for-Web-Cloud-based-Application/blob/master/Lab%20Assignments/lab%205%20-Maps%20Weather%20and%20YouTube%20Api/Documentation/C1.PNG)
+![](https://github.com/nagarajureddymyaka/Programming-for-Web-Cloud-based-Application/blob/master/Lab%20Assignments/lab%205%20-Maps%20Weather%20and%20YouTube%20Api/Documentation/A1.PNG)
 
 ## 
 ### 
-![](https://github.com/nagarajureddymyaka/Programming-for-Web-Cloud-based-Application/blob/master/Lab%20Assignments/lab%205%20-Maps%20Weather%20and%20YouTube%20Api/Documentation/C3.PNG)
+![](https://github.com/nagarajureddymyaka/Programming-for-Web-Cloud-based-Application/blob/master/Lab%20Assignments/lab%205%20-Maps%20Weather%20and%20YouTube%20Api/Documentation/A2.PNG)
 
 ## 
